@@ -37,7 +37,7 @@ if (values["update-baseline"]) {
   process.exit(0);
 }
 
-const d = diff(findings, loadBaseline(baselineFile), config.failOn);
+const d = diff(findings, loadBaseline(baselineFile), config.failOn, config.pages.map((p) => p.name));
 const reportDir = resolve(root, config.reportDir);
 mkdirSync(reportDir, { recursive: true });
 writeFileSync(resolve(reportDir, "index.html"), htmlReport(d, config.failOn));

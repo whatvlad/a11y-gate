@@ -41,3 +41,9 @@ test("baseline entries that disappeared are reported as fixed", () => {
   assert.deepEqual(d.fixed, ["axe:image-alt@home::img"]);
   assert.equal(d.blocking.length, 0);
 });
+
+test("baseline entries for pages that were not scanned are not reported as fixed", () => {
+  const baseline = new Set(["axe:image-alt@home::img", "axe:image-alt@demo::img"]);
+  const d = diff([], baseline, "serious", ["home"]);
+  assert.deepEqual(d.fixed, ["axe:image-alt@home::img"]);
+});

@@ -43,13 +43,21 @@ export interface Diff {
   fixed: string[];
 }
 
-export function diff(findings: Finding[], baseline: Set<string>, failOn: Impact): Diff {
+/** Page name stored in an id built by makeId(). */
+export const pageOf = (id: string): string => /@(.*?)::/.exec(id)?.[1] ?? "";
+
+/**
+ * @param scannedPages pages in this run. Baseline entries for other pages are
+ *   ignored: a page that was not scanned is not "fixed".
+ */
+export function diff(findings: Finding[], baseline: Set<string>, failOn: Impact, scannedPages?: string[]): Diff {
   const seen = new Set(findings.map((f) => f.id));
+  const inScope = (id: string) => !scannedPages || scannedPages.includes(pageOf(id));
   const added = findings.filter((f) => !baseline.has(f.id));
   return {
     added,
     blocking: added.filter((f) => atLeast(f.impact, failOn)),
     known: findings.filter((f) => baseline.has(f.id)),
-    fixed: [...baseline].filter((id) => !seen.has(id)).sort(),
+    fixed: [...baseline].filter((id) => inScope(id) && !seen.has(id)).sort(),
   };
 }
