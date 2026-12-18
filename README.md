@@ -52,7 +52,7 @@ npx tsx src/cli.ts --config examples/mathloop.config.json
 }
 ```
 
-`url` can be an http(s) address or a path to a local HTML file.
+`url` can be an http(s) address, a bare domain such as `example.com` (https is assumed), or a path to a local HTML file.
 
 ## Demo pages
 
