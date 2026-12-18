@@ -1,0 +1,64 @@
+{
+  "findings": [
+    {
+      "id": "axe:button-name@broken::button",
+      "rule": "button-name",
+      "page": "broken",
+      "target": "button"
+    },
+    {
+      "id": "axe:color-contrast@broken::.hint",
+      "rule": "color-contrast",
+      "page": "broken",
+      "target": ".hint"
+    },
+    {
+      "id": "axe:html-has-lang@broken::html",
+      "rule": "html-has-lang",
+      "page": "broken",
+      "target": "html"
+    },
+    {
+      "id": "axe:image-alt@broken::img",
+      "rule": "image-alt",
+      "page": "broken",
+      "target": "img"
+    },
+    {
+      "id": "axe:select-name@broken::select",
+      "rule": "select-name",
+      "page": "broken",
+      "target": "select"
+    },
+    {
+      "id": "keyboard:focus-not-visible@broken::body > button:nth-of-type(1)",
+      "rule": "focus-not-visible",
+      "page": "broken",
+      "target": "body > button:nth-of-type(1)"
+    },
+    {
+      "id": "keyboard:focus-not-visible@broken::body > p:nth-of-type(2) > a:nth-of-type(1)",
+      "rule": "focus-not-visible",
+      "page": "broken",
+      "target": "body > p:nth-of-type(2) > a:nth-of-type(1)"
+    },
+    {
+      "id": "keyboard:focus-not-visible@broken::body > p:nth-of-type(2) > a:nth-of-type(2)",
+      "rule": "focus-not-visible",
+      "page": "broken",
+      "target": "body > p:nth-of-type(2) > a:nth-of-type(2)"
+    },
+    {
+      "id": "keyboard:focus-trap@trap::#email",
+      "rule": "focus-trap",
+      "page": "trap",
+      "target": "#email"
+    },
+    {
+      "id": "keyboard:unreachable-control@broken::body > div:nth-of-type(1)",
+      "rule": "unreachable-control",
+      "page": "broken",
+      "target": "body > div:nth-of-type(1)"
+    }
+  ]
+}

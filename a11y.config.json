@@ -1,0 +1,8 @@
+{
+  "pages": [
+    { "name": "broken", "url": "demo/broken.html" },
+    { "name": "fixed", "url": "demo/fixed.html" },
+    { "name": "trap", "url": "demo/trap.html" }
+  ],
+  "failOn": "serious"
+}

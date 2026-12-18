@@ -1,0 +1,21 @@
+{
+  "name": "a11y-gate",
+  "version": "0.1.0",
+  "description": "Accessibility gate for CI: Playwright + axe-core + keyboard checks, with a baseline so only new issues fail the build",
+  "scripts": {
+    "scan": "tsx src/cli.ts",
+    "baseline": "tsx src/cli.ts --update-baseline",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

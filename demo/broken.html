@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Coffee order (broken)</title>
+<style>
+  body { font-family: sans-serif; margin: 2rem; }
+  .hint { color: #b5b5b5; }                 /* low contrast on white */
+  a, button { outline: none; }              /* focus ring removed */
+  .fake-btn { display: inline-block; padding: .4rem .8rem; background: #0b57d0; color: #fff; cursor: pointer; }
+  .icon-btn { border: 0; background: none; font-size: 1.2rem; }
+</style>
+</head>
+<body>
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="120" height="60">
+  <h3>Order a coffee</h3>
+  <p class="hint">Orders before 11:00 are 10% off.</p>
+
+  <input type="text" placeholder="Your name">
+  <select><option>Latte</option><option>Flat white</option></select>
+
+  <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 3h3l2 9h9l2-7H6" fill="none" stroke="#000"/></svg></button>
+  <div class="fake-btn" onclick="alert('ordered')">Order now</div>
+
+  <p><a href="#menu">Menu</a> · <a href="#contact">Contact</a></p>
+</body>
+</html>

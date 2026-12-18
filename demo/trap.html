@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Newsletter popup (focus trap)</title></head>
+<body>
+  <main>
+    <h1>Newsletter</h1>
+    <label for="email">Email</label>
+    <!-- Bug: a "validation" handler cancels Tab, so keyboard users are stuck here. -->
+    <input id="email" type="email"
+           onkeydown="if (event.key === 'Tab') event.preventDefault()">
+    <button type="button">Subscribe</button>
+  </main>
+</body>
+</html>

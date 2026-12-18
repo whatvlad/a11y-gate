@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coffee order (fixed)</title>
+<style>
+  body { font-family: sans-serif; margin: 2rem; }
+  .hint { color: #595959; }                 /* 7:1 on white */
+  :focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+  .order-btn { padding: .4rem .8rem; background: #0b57d0; color: #fff; border: 0; }
+  .icon-btn { border: 0; background: none; font-size: 1.2rem; }
+</style>
+</head>
+<body>
+  <main>
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="120" height="60" alt="Coffee shop logo">
+    <h1>Order a coffee</h1>
+    <p class="hint">Orders before 11:00 are 10% off.</p>
+
+    <label for="name">Your name</label>
+    <input id="name" type="text" autocomplete="name">
+    <label for="drink">Drink</label>
+    <select id="drink"><option>Latte</option><option>Flat white</option></select>
+
+    <button class="icon-btn" aria-label="View cart"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h3l2 9h9l2-7H6" fill="none" stroke="#000"/></svg></button>
+    <button class="order-btn" type="button">Order now</button>
+
+    <nav aria-label="Footer"><a href="#menu">Menu</a> · <a href="#contact">Contact</a></nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "pages": [
+    { "name": "home", "url": "https://mathloop.net/" },
+    { "name": "login", "url": "https://mathloop.net/login" },
+    { "name": "demo", "url": "https://mathloop.net/demo" },
+    { "name": "practice", "url": "https://mathloop.net/practice" },
+    { "name": "feedback", "url": "https://mathloop.net/feedback" },
+    { "name": "support", "url": "https://mathloop.net/support" }
+  ],
+  "failOn": "serious",
+  "baselineFile": "mathloop-baseline.json",
+  "reportDir": "../a11y-report/mathloop"
+}
